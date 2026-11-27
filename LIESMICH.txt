@@ -1,0 +1,9 @@
+Helden-Software im Browser (CheerpJ)
+
+Lokal starten:
+  1. Ordner entpacken.
+  2. Im Ordner ein Terminal oeffnen und ausfuehren:  python3 -m http.server 8080
+  3. Im Browser http://localhost:8080 oeffnen.
+
+Online: den Ordner auf GitHub Pages, Netlify o.ae. hochladen. Nur privat nutzen,
+die .jar gehoert Helden-Software. CheerpJ ist fuer private Nutzung kostenlos.
